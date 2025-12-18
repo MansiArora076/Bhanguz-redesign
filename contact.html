@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Bhanguz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4RZy..."
+  crossorigin="anonymous"
+  referrerpolicy="no-referrer"
+/>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-MP3Dd8z2NjdqwzS2gmgaJTn1iJ1i8LojRxurx8WcN6iYG3PaY5E9O+V1YxDCEV4VpWw2X2gYdEx+kt1aQlr9wQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <div class="topbar-left">
+                <span><i class="fa-solid fa-location-dot"></i> 1510 Sector 82, Mohali India (140306)</span>
+                <span><i class="fa-solid fa-phone"></i> +91-946-543-4150</span>
+            </div>
+            <a class="topbar-mail" href="mailto:sales@bhanguz.com"><i class="fa-solid fa-envelope"></i>
+                sales@bhanguz.com</a>
+        </div>
+    </div>
+
+    <header class="navbar">
+        <div class="container nav-inner">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="Bhanguz logo"></a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="career.html">Career</a>
+                <a href="journey.html">Our Journey</a>
+                <a href="index.html#portfolio">Portfolio</a>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+            <button class="nav-cta" onclick="window.location.href='contact.html'">
+                Let's Talk
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Contact Page Header -->
+        <section class="contact-page-header">
+            <div class="container">
+                <div class="contact-breadcrumbs">
+                    <a href="index.html">HOME</a> <span>></span> <span>CONTACT US</span>
+                </div>
+                <h1 class="contact-main-title">Contact Us</h1>
+                <a href="#contact-form-section" class="find-out-more">
+                    Find Out More
+                    <i class="fa-solid fa-chevron-down"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Information Cards -->
+        <section class="contact-info-cards">
+            <div class="container">
+                <div class="contact-cards-grid">
+                    <div class="contact-info-card">
+                        <div class="contact-card-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>sales@bhanguz.com</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-card-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <h3>Phone Number</h3>
+                        <p>+91-946-543-4150</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-card-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <h3>Address</h3>
+                        <p>1510 Sector 82, Mohali India (140306)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="contact-map-section">
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.1234567890123!2d76.7123456!3d30.7123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390f93a6ce2e6b07%3A0x9c8b8b8b8b8b8b8b!2sSector%2082%2C%20Mohali%2C%20Punjab%20140306!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+                    width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+        <!-- Contact Form Section (Dark Background) -->
+        <section id="contact-form-section" class="contact-form-section">
+            <div class="contact-form-triangle"></div>
+            <div class="container">
+                <div class="contact-form-header">
+                    <h2>GET IN TOUCH</h2>
+                    <p>Get in touch with us today for any questions or assistance - we're here to help!</p>
+                </div>
+                <form class="contact-page-form">
+                    <div class="form-field">
+                        <div class="form-field-icon">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <input type="text" id="contact-name" name="name" placeholder="Name" required>
+                    </div>
+                    <div class="form-field">
+                        <div class="form-field-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <input type="email" id="contact-email" name="email" placeholder="E-mail" required>
+                        <span class="form-hint">Please enter a valid email address.</span>
+                    </div>
+                    <div class="form-field">
+                        <div class="form-field-icon">
+                            <i class="fa-solid fa-tag"></i>
+                        </div>
+                        <input type="text" id="contact-subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-field">
+                        <div class="form-field-icon">
+                            <i class="fa-solid fa-message"></i>
+                        </div>
+                        <textarea id="contact-message" name="message" rows="6" placeholder="Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-send-message">
+                        <i class="fa-solid fa-paper-plane"></i> SEND MESSAGE
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="Bhanguz logo">
+                </div>
+                
+                <p>You think, we implement. Transforming ideas into impactful strategies with precision and creativity.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fa-solid fa-envelope"></i> sales@bhanguz.com</li>
+                    <li><i class="fa-solid fa-phone"></i> +91-946-543-4150</li>
+                    <li><i class="fa-solid fa-location-dot"></i> 1510 Sector 82, Mohali India</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>Bhanguz © Copyright 2025. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Smooth scroll for "Find Out More" link
+        document.querySelector('.find-out-more')?.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector('#contact-form-section')?.scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+
+        // Form submission handler
+        document.querySelector('.contact-page-form')?.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
